@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Abhishek! ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <canvas id="fxCanvas"></canvas>
+
+    <div id="loader">
+        <div class="loader-content">
+            <h2 class="cinematic-text animate-pulse">A Special Message Is Waiting...</h2>
+            <div class="countdown-wrapper">
+                <span id="countdown">5</span>
+            </div>
+            <button id="startBtn" class="btn hidden"><i class="fa-solid fa-play"></i> Start Birthday Experience</button>
+        </div>
+    </div>
+
+    <main id="main-content" class="hidden">
+        
+        <section class="hero-section" id="hero">
+            <div class="hero-container">
+                <h1 id="typewriter-title" class="neon-text-cyan"></h1>
+                <h3 class="sub-title sub-neon-purple opacity-0" id="hero-subtitle">Son of Suresh Chand</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="message">
+            <div class="container">
+                <div class="glass-card letter-card interactive-3d">
+                    <div class="card-glow"></div>
+                    <div class="letter-header">
+                        <i class="fa-solid fa-envelope-open-text neon-icon-pink"></i>
+                        <h2>A Letter To My Brother</h2>
+                    </div>
+                    <div class="letter-body" id="emotional-letter">
+                        </div>
+                </div>
+            </div>
+        </section>
+
+    
+       <section class="section-padding" id="brotherhood">
+    <div class="container">
+        <h2 class="section-title neon-text-purple">The Pillars of Us</h2>
+        <div class="cards-grid">
+            
+            <div class="glass-card status-card scroll-reveal">
+                <div class="status-icon pink-glow">
+                    <img src="dreaming.png" alt="Icon">
+                </div>
+                <h3>BIHARI GAWAR</h3>
+            </div>
+
+            <div class="glass-card status-card scroll-reveal">
+                <div class="status-icon cyan-glow">
+                    <img src="breasts.png" alt="Icon">
+                </div>
+                <h3>PETROL PUMP WITH NICE BOOBS</h3>
+            </div>
+
+            <div class="glass-card status-card scroll-reveal">
+                <div class="status-icon purple-glow">
+                    <img src="person.png" alt="Icon">
+                </div>
+                <h3>APARICHIT'S COPY</h3>
+            </div>
+
+            <div class="glass-card status-card scroll-reveal">
+                <div class="status-icon pink-glow">
+                    <img src="man.png" alt="Icon">
+                </div>
+                <h3>THE BEST(ME)</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+        <section class="section-padding" id="cake-zone">
+            <div class="container flex-center flex-column">
+                <h2 class="section-title neon-text-pink">Make A Wish, Bro</h2>
+                <p class="section-subtitle">Click the cake to light the candles and spark celebrations!</p>
+                
+                <div class="cake-wrapper" id="birthdayCake">
+                    <div class="cake-base"></div>
+                    <div class="cake-layer-middle"></div>
+                    <div class="cake-layer-top"></div>
+                    <div class="icing"></div>
+                    <div class="candles-container" id="candlesBox"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="surprise-zone">
+            <div class="container flex-center">
+                <button id="surpriseBtn" class="glow-btn-large">
+                    <span>🎁 OPEN SECRET SURPRISE 🎁</span>
+                </button>
+            </div>
+        </section>
+
+        <footer class="final-scene">
+            <div class="final-content container text-center">
+                <h2 id="final-line-1" class="scroll-reveal-text">No Matter What Happens,<br>You Will Always Be My Brother.</h2>
+                <h1 id="final-line-2" class="scroll-reveal-text neon-text-pink">❤️ Happy Birthday Abhishek ❤️</h1>
+            </div>
+        </footer>
+    </main>
+
+    <div id="surprise-overlay" class="hidden">
+        <div class="surprise-content text-center">
+            
+            <div id="game-stage">
+                <h2 class="game-title neon-text-cyan">Brotherhood Matcher ✨</h2>
+                <p class="game-subtitle">Match our legendary dynamics to unlock the final secret code...</p>
+                
+                <div class="memory-game-grid" id="gameGrid">
+                    </div>
+            </div>
+
+            <div id="win-stage" class="hidden">
+                <h1 class="giant-text text-pop">YOU ARE NOT JUST MY FRIEND...</h1>
+                <h1 class="giant-text text-pop pulse-heart color-pink">YOU ARE MY BROTHER ❤️</h1>
+                <p class="sub-giant-text delay-text">Thank you for being part of my journey.</p>
+                <button id="closeSurprise" class="btn mt-4">Return to Reality</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
